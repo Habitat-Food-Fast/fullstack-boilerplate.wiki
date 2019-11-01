@@ -6,7 +6,7 @@ This is a full stack technical test we use as part of the hiring process at Habi
 
 A core part of our business is the ability to efficiently route our runners between restaurant pickups and customer deliveries, including 'batched' orders (runner has 2+ orders in their queue simultaneously). Dispatchers being able to visualize a runner's route is crucial to a smooth operation.
 
-The goal of this challenge is to build a small app, with the frameworks/tools of your choice, to enter and visualize a route
+**The goal of this challenge is to build a small app to enter and visualize a route. You can use the React/Typescript/Node.js boilerplate at the root of this repo OR with the frameworks/tools of your choice, no penalty either way! **
 
 The app will have two different components:
 - **TaskEnter** - Address input using [Google's Places Autocomplete widget](https://developers.google.com/maps/documentation/javascript/places-autocomplete). Task should be able to be marked as a pickup or dropoff, and submitted to **TaskList**
