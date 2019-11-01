@@ -1,4 +1,4 @@
-# [Habitat Logistics](https://tryhabitat.com) - Technical test (full stack)
+# [Habitat Logistics](https://tryhabitat.com) - Technical test (front-end + integrations)
 
 This is a full stack technical test we use as part of the hiring process at Habitat Logistics - it should take somewhere between 6-8 hours depending on your choice of stack and overall experience.
 
