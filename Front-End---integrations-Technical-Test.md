@@ -11,7 +11,7 @@ The app will have two different components:
 - **TaskList** - Ordered set of tasks that can be resorted (Pickup=>Dropoff=>Pickup=>Dropoff to Pickup=>Pickup=>Dropoff=>Dropoff)
 - **TaskMap** - Display Pickup and Dropoff markers in order, with route in between, using this [example](https://developers.google.com/maps/documentation/javascript/directions) + the additional parameters of Google's [DirectionService API](https://developers.google.com/maps/documentation/javascript/directions#DirectionsRequests) for waypoints.
 
-Show us what you can do in 8 hours top :)
+Try not to spend more than 8 hours on this!! :)
 
 To give you an idea, here what **TaskList** and **TaskMap** look like on our dispatch platform. For the task list implementation, it's unnecessary to have any runner or restaurant information as depicted below.
 
