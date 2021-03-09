@@ -10,5 +10,3 @@ The app will have two different components:
 - **TaskEnter** - Address input using [Google's Places Autocomplete widget](https://developers.google.com/maps/documentation/javascript/places-autocomplete). Task should be able to be marked as a pickup or dropoff, and submitted to **TaskList**
 - **TaskList** - Ordered set of tasks that can be resorted (Pickup=>Dropoff=>Pickup=>Dropoff to Pickup=>Pickup=>Dropoff=>Dropoff)
 - **TaskMap** - Display Pickup and Dropoff markers in order, with route in between, using this [example](https://developers.google.com/maps/documentation/javascript/directions) + the additional parameters of Google's [DirectionService API](https://developers.google.com/maps/documentation/javascript/directions#DirectionsRequests) for waypoints.
-
-This challenge should take anywhere from 5-15 hours, depending on your experience :)
